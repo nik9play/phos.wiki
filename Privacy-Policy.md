@@ -1,0 +1,1 @@
+### phos does not collect any information about your device.
